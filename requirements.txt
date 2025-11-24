@@ -1,0 +1,26 @@
+# Python dependencies for pDME-experiments
+# Tested with Python 3.9+
+
+# Core scientific computing
+numpy==1.24.0
+scipy==1.10.0
+
+# Plotting and visualization
+matplotlib==3.7.0
+
+# Jupyter notebook support
+jupyter==1.0.0
+notebook==6.5.4
+ipykernel==6.23.0
+
+# Data handling
+pandas==2.0.0
+
+# YAML configuration
+pyyaml==6.0
+
+# Statistical analysis
+scikit-learn==1.2.2
+
+# Optional: Progress bars
+tqdm==4.65.0
