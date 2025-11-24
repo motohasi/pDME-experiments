@@ -1,5 +1,7 @@
 # pDME-experiments
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17686519.svg)](https://doi.org/10.5281/zenodo.17686519)
+
 Experimental validation for **Probabilistic Descriptive Medium Eta (p-DME)**.
 
 **Paper**: "Probabilistic Descriptive Medium Eta: Extending Categorical Semantics to Stochastic Transport and Update Operations"  
